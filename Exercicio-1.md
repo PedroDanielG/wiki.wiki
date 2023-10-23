@@ -10,7 +10,7 @@
 - **Nome**: AAAA
 - "E-mail": AAAA@ualg.pt
 
-### Objetivos
+### _**Objetivos**_
 Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respeitantes à produção e publicação de informação. (...)
 
 ## Programação
